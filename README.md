@@ -1,4 +1,4 @@
-🟣 ColorBot For valorant (Educational)
+🟣 ColorBot For Valorant Purple Outline Detection (Educational)
 📖 Overview
 This is an open-source project built strictly for Educational and Research Purposes.
 
@@ -20,6 +20,22 @@ Vectorized Color Matching: Uses NumPy for matrix operations to efficiently filte
 Kernel-Level Input Injection (Interception): Integrates the Interception Driver (via a custom C++ wrapper) to simulate hardware-level input. This demonstrates how to send inputs that bypass the Windows LLMHF_INJECTED flag.
 
 Dynamic Configuration: Allows users to adjust the Field of View (FOV), Color Tolerance, and Trigger Delays in real-time to observe how the detection algorithm behaves.
+
+🔑 License Activation (Required to Access)
+This software is protected by a Hardware ID (HWID) licensing system. To use the application, you must generate a valid license key using the provided Keygen tool.
+
+How to generate a key:
+When you first launch the application, it will display your unique HWID on the screen.
+
+Copy this HWID.
+
+Open the Keygen (included in the release or source code) and paste your HWID into it.
+
+The Keygen will generate a license key bound to your specific hardware.
+
+Paste this generated key back into the application to unlock it.
+
+Note: The license is bound to your hardware ID. If you change your motherboard or main network adapter, you will need to generate a new key.
 
 ⚙️ Architecture
 Capture Module: Continuously captures a small region (e.g., 15x15 pixels) at the center of the screen.
@@ -60,5 +76,7 @@ How game engines render outlines in Colorblind Modes (e.g., Tritanopia) and how 
 This project is distributed under the MIT License. You are free to use, modify, and distribute the code for educational and research purposes only.
 
 Author: @andrewtuff
-Disclaimer: This repository is for research into Computer Vision and Windows Kernel-level input emulation. It is not affiliated with, endorsed by, or intended for use in any specific video game,
+Disclaimer: This repository is for research into Computer Vision and Windows Kernel-level input emulation. It is not affiliated with, endorsed by, or intended for use in any specific video game.
+
 *DO NOT USING FOR CHEATING LIKE VANGUARD BECAUSE VANGUARD CAN DESTROYED YOUR HWID AND BAN ( 4 MOTHS UNBAN )*
+
